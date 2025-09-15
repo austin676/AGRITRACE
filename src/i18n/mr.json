@@ -1,0 +1,102 @@
+{
+  "common": {
+    "changeRole": "भूमिका बदला"
+  },
+  "farmer": {
+    "title": "शेतकरी डॅशबोर्ड",
+    "createNewBatch": "नवा बॅच तयार करा",
+    "newBatch": "नवा बॅच",
+    "productType": "उत्पादन प्रकार",
+    "variety": "वाण",
+    "quantity": "प्रमाण (किलो)",
+    "quantityPlaceholder": "0",
+    "harvestDate": "कापणी दिनांक",
+    "farmLocation": "शेतीचे स्थान",
+    "farmLocationPlaceholder": "गाव, जिल्हा",
+    "voiceInput": "आवाज इनपुट",
+    "voiceRecorded": "आवाज नोंदवला",
+    "listening": "ऐकत आहे… थांबवण्यासाठी टॅप करा",
+    "photosEvidence": "फोटो / पुरावे",
+    "chooseFiles": "फाईल निवडा",
+    "createBatchAndQR": "बॅच आणि क्यूआर तयार करा",
+    "myBatches": "माझे बॅच",
+    "viewQR": "क्यूआर पाहा"
+  },
+  "table": {
+    "batchId": "बॅच आयडी",
+    "product": "उत्पादन",
+    "quantity": "प्रमाण",
+    "status": "स्थिती",
+    "actions": "क्रिया"
+  },
+  "consumer": {
+    "title": "ग्राहक ट्रेसिबिलिटी",
+    "scannerTitle": "उत्पादन ट्रेसिबिलिटी स्कॅनर",
+    "scanQrCode": "क्यूआर कोड स्कॅन करा",
+    "orEnter": "किंवा बॅच आयडी मॅन्युअली टाका",
+    "inputPlaceholder": "बॅच आयडी टाका (उदा., b-1001)",
+    "search": "शोधा",
+    "journeyTimeline": "प्रवास टाइमलाइन",
+    "batchDetails": "बॅच तपशील",
+    "product": "उत्पादन",
+    "batchId": "बॅच आयडी",
+    "quantity": "प्रमाण",
+    "harvestDate": "कापणी दिनांक",
+    "currentStatus": "सध्याची स्थिती",
+    "completed": "उत्पादनाने पुरवठा साखळीतील प्रवास पूर्ण केला आहे",
+    "scanModalTitle": "क्यूआर स्कॅन करा",
+    "close": "बंद करा",
+    "pointCamera": "आपला कॅमेरा क्यूआर कोडकडे करा."
+  },
+  "products": {
+    "Tomatoes": "टोमॅटो",
+    "Rice": "तांदूळ",
+    "Potatoes": "बटाटे",
+    "Spinach": "पालक",
+    "Carrots": "गाजर",
+    "Onions": "कांदे",
+    "Wheat": "गहू",
+    "Corn": "मका",
+    "Lettuce": "लेट्यूस",
+    "Peppers": "मिरची"
+  },
+  "status": {
+    "pending_approval": "मंजुरी प्रलंबित",
+    "approved": "मंजूर",
+    "with_distributor": "वितरकाजवळ",
+    "in_transit_to_retailer": "रिटेलरकडे नेण्यात",
+    "with_retailer": "रिटेलरकडे",
+    "sold_to_consumer": "ग्राहकास विकले"
+  },
+  "distributor": {
+    "title": "वितरक डॅशबोर्ड",
+    "incomingBatches": "येणारे बॅच",
+    "awaitingApproval": "मंजुरीची प्रतीक्षा",
+    "reviewBatch": "बॅच पुनरावलोकन",
+    "approvedInventory": "मंजूर इन्व्हेंटरी",
+    "readyForShipment": "शिपमेंटसाठी तयार",
+    "sendToRetailer": "रिटेलरकडे पाठवा"
+  },
+  "retailer": {
+    "title": "रिटेलर डॅशबोर्ड",
+    "incomingStock": "येणारा साठा",
+    "fromDistributors": "वितरकांकडून",
+    "inTransit": "प्रवासात",
+    "receiveGoods": "माल प्राप्त करा",
+    "currentInventory": "सध्याची इन्व्हेंटरी",
+    "inStore": "स्टोअरमध्ये",
+    "sellToConsumer": "ग्राहकाला विक्री करा"
+  },
+  "admin": {
+    "title": "प्रशासक डॅशबोर्ड",
+    "totalBatches": "एकूण बॅच",
+    "verifiedBatches": "पडताळलेले बॅच",
+    "activeUsers": "सक्रिय वापरकर्ते",
+    "completionRate": "पूर्णता दर",
+    "statusDistribution": "स्थिती वितरण",
+    "allBatches": "सर्व बॅच",
+    "farmer": "शेतकरी",
+    "created": "तयार"
+  }
+}
+

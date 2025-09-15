@@ -1,0 +1,102 @@
+{
+  "common": {
+    "changeRole": "Change Role"
+  },
+  "farmer": {
+    "title": "Farmer Dashboard",
+    "createNewBatch": "Create New Batch",
+    "newBatch": "New Batch",
+    "productType": "Product Type",
+    "variety": "Variety",
+    "quantity": "Quantity (kg)",
+    "quantityPlaceholder": "0",
+    "harvestDate": "Harvest Date",
+    "farmLocation": "Farm Location",
+    "farmLocationPlaceholder": "Village, District",
+    "voiceInput": "Voice Input",
+    "voiceRecorded": "Voice Recorded",
+    "listening": "Listening… Tap to stop",
+    "photosEvidence": "Photos / Evidence",
+    "chooseFiles": "Choose Files",
+    "createBatchAndQR": "Create Batch and QR",
+    "myBatches": "My Batches",
+    "viewQR": "View QR"
+  },
+  "table": {
+    "batchId": "Batch ID",
+    "product": "Product",
+    "quantity": "Quantity",
+    "status": "Status",
+    "actions": "Actions"
+  },
+  "consumer": {
+    "title": "Consumer Traceability",
+    "scannerTitle": "Product Traceability Scanner",
+    "scanQrCode": "Scan QR Code",
+    "orEnter": "Or enter batch ID manually",
+    "inputPlaceholder": "Enter batch ID (e.g., b-1001)",
+    "search": "Search",
+    "journeyTimeline": "Journey Timeline",
+    "batchDetails": "Batch Details",
+    "product": "Product",
+    "batchId": "Batch ID",
+    "quantity": "Quantity",
+    "harvestDate": "Harvest Date",
+    "currentStatus": "Current Status",
+    "completed": "Product has completed its journey through the supply chain",
+    "scanModalTitle": "Scan QR",
+    "close": "Close",
+    "pointCamera": "Point your camera at the QR code."
+  },
+  "products": {
+    "Tomatoes": "Tomatoes",
+    "Rice": "Rice",
+    "Potatoes": "Potatoes",
+    "Spinach": "Spinach",
+    "Carrots": "Carrots",
+    "Onions": "Onions",
+    "Wheat": "Wheat",
+    "Corn": "Corn",
+    "Lettuce": "Lettuce",
+    "Peppers": "Peppers"
+  },
+  "status": {
+    "pending_approval": "Pending approval",
+    "approved": "Approved",
+    "with_distributor": "With distributor",
+    "in_transit_to_retailer": "In transit to retailer",
+    "with_retailer": "With retailer",
+    "sold_to_consumer": "Sold to consumer"
+  },
+  "distributor": {
+    "title": "Distributor Dashboard",
+    "incomingBatches": "Incoming Batches",
+    "awaitingApproval": "Awaiting approval",
+    "reviewBatch": "Review Batch",
+    "approvedInventory": "Approved Inventory",
+    "readyForShipment": "Ready for shipment",
+    "sendToRetailer": "Send to Retailer"
+  },
+  "retailer": {
+    "title": "Retailer Dashboard",
+    "incomingStock": "Incoming Stock",
+    "fromDistributors": "From distributors",
+    "inTransit": "In Transit",
+    "receiveGoods": "Receive Goods",
+    "currentInventory": "Current Inventory",
+    "inStore": "In Store",
+    "sellToConsumer": "Sell to Consumer"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "totalBatches": "Total Batches",
+    "verifiedBatches": "Verified Batches",
+    "activeUsers": "Active Users",
+    "completionRate": "Completion Rate",
+    "statusDistribution": "Status Distribution",
+    "allBatches": "All Batches",
+    "farmer": "Farmer",
+    "created": "Created"
+  }
+}
+

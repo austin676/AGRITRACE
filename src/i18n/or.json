@@ -1,0 +1,102 @@
+{
+  "common": {
+    "changeRole": "ଭୂମିକା ପରିବର୍ତ୍ତନ କରନ୍ତୁ"
+  },
+  "farmer": {
+    "title": "ଚାଷୀ ଡ୍ୟାଶବୋର୍ଡ",
+    "createNewBatch": "ନୂତନ ବ୍ୟାଚ ସୃଷ୍ଟି କରନ୍ତୁ",
+    "newBatch": "ନୂତନ ବ୍ୟାଚ",
+    "productType": "ପଣ୍ୟ ପ୍ରକାର",
+    "variety": "ଜାତି",
+    "quantity": "ପରିମାଣ (କି.ଗ୍ରା.)",
+    "quantityPlaceholder": "0",
+    "harvestDate": "କଟାଇ ତାରିଖ",
+    "farmLocation": "ଖେତ ଅବସ୍ଥାନ",
+    "farmLocationPlaceholder": "ଗାଁ, ଜିଲ୍ଲା",
+    "voiceInput": "ଭଏସ୍ ଇନପୁଟ୍",
+    "voiceRecorded": "ଭଏସ୍ ରେକର୍ଡ ହେଲା",
+    "listening": "ଶୁଣୁଛି… ବନ୍ଦ କରିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ",
+    "photosEvidence": "ଫଟୋ / ପ୍ରମାଣ",
+    "chooseFiles": "ଫାଇଲ୍ ଚୟନ କରନ୍ତୁ",
+    "createBatchAndQR": "ବ୍ୟାଚ ଏବଂ QR ସୃଷ୍ଟି କରନ୍ତୁ",
+    "myBatches": "ମୋର ବ୍ୟାଚଗୁଡିକ",
+    "viewQR": "QR ଦେଖନ୍ତୁ"
+  },
+  "table": {
+    "batchId": "ବ୍ୟାଚ ID",
+    "product": "ପଣ୍ୟ",
+    "quantity": "ପରିମାଣ",
+    "status": "ସ୍ଥିତି",
+    "actions": "କାର୍ଯ୍ୟ"
+  },
+  "consumer": {
+    "title": "ଭୋକ୍ତା ଟ୍ରେସିବିଲିଟି",
+    "scannerTitle": "ପଣ୍ୟ ଟ୍ରେସିବିଲିଟି ସ୍କାନର",
+    "scanQrCode": "QR କୋଡ୍ ସ୍କାନ୍ କରନ୍ତୁ",
+    "orEnter": "ନାହିଁ ହେଲେ ବ୍ୟାଚ ID ହସ୍ତଚାଳିତ ଭରନ୍ତୁ",
+    "inputPlaceholder": "ବ୍ୟାଚ ID ଭରନ୍ତୁ (ଯଥା, b-1001)",
+    "search": "ଖୋଜନ୍ତୁ",
+    "journeyTimeline": "ଯାତ୍ରା ଟାଇମ୍ଲାଇନ୍",
+    "batchDetails": "ବ୍ୟାଚ ବିବରଣୀ",
+    "product": "ପଣ୍ୟ",
+    "batchId": "ବ୍ୟାଚ ID",
+    "quantity": "ପରିମାଣ",
+    "harvestDate": "କଟାଇ ତାରିଖ",
+    "currentStatus": "ବର୍ତ୍ତମାନ ସ୍ଥିତି",
+    "completed": "ପଣ୍ୟଟି ଯୋଗାଣ ଶୃଖଳାର ଯାତ୍ରା ସମାପ୍ତ କରିଛି",
+    "scanModalTitle": "QR ସ୍କାନ୍ କରନ୍ତୁ",
+    "close": "ବନ୍ଦ କରନ୍ତୁ",
+    "pointCamera": "ଆପଣଙ୍କ କ୍ୟାମେରାକୁ QR କୋଡ୍ ଦିଗରେ ଧରନ୍ତୁ।"
+  },
+  "products": {
+    "Tomatoes": "ଟମାଟର",
+    "Rice": "ଚାଉଳ",
+    "Potatoes": "ଆଳୁ",
+    "Spinach": "ପାଳଙ୍ଗ",
+    "Carrots": "ଗାଜର",
+    "Onions": "ପିଆଜ",
+    "Wheat": "ଗହୁଁ",
+    "Corn": "ମକା",
+    "Lettuce": "ଲେଟୁସ୍",
+    "Peppers": "ଲଙ୍କା"
+  },
+  "status": {
+    "pending_approval": "ମଞ୍ଜୁରି ପ୍ରତିକ୍ଷାରତ",
+    "approved": "ମଞ୍ଜୁରିପ୍ରାପ୍ତ",
+    "with_distributor": "ବଣିକ୍ ପାଖରେ",
+    "in_transit_to_retailer": "ରିଟେଲର୍ କୁ ଯାଉଛି",
+    "with_retailer": "ରିଟେଲର୍ ପାଖରେ",
+    "sold_to_consumer": "ଭୋକ୍ତାଙ୍କୁ ବିକ୍ରି"
+  },
+  "distributor": {
+    "title": "ବଣିକ୍ ଡ୍ୟାଶବୋର୍ଡ",
+    "incomingBatches": "ଆସୁଥିବା ବ୍ୟାଚଗୁଡିକ",
+    "awaitingApproval": "ମଞ୍ଜୁରି ପାଇଁ ପ୍ରତିକ୍ଷାରତ",
+    "reviewBatch": "ବ୍ୟାଚ ରିଭ୍ୟୁ",
+    "approvedInventory": "ମଞ୍ଜୁରିପ୍ରାପ୍ତ ଭଣ୍ଡାର",
+    "readyForShipment": "ପଠାଇବାକୁ ପ୍ରସ୍ତୁତ",
+    "sendToRetailer": "ରିଟେଲର୍ କୁ ପଠାନ୍ତୁ"
+  },
+  "retailer": {
+    "title": "ରିଟେଲର୍ ଡ୍ୟାଶବୋର୍ଡ",
+    "incomingStock": "ଆସୁଥିବା ସ୍ଟକ୍",
+    "fromDistributors": "ଡିଷ୍ଟ୍ରିବ୍ୟୁଟର୍ ଠାରୁ",
+    "inTransit": "ପରିବହନରେ",
+    "receiveGoods": "ମାଲ ଗ୍ରହଣ କରନ୍ତୁ",
+    "currentInventory": "ବର୍ତ୍ତମାନ ଭଣ୍ଡାର",
+    "inStore": "ଷ୍ଟୋର୍ ଭିତରେ",
+    "sellToConsumer": "ଭୋକ୍ତାଙ୍କୁ ବିକ୍ରି କରନ୍ତୁ"
+  },
+  "admin": {
+    "title": "ପ୍ରଶାସକ ଡ୍ୟାଶବୋର୍ଡ",
+    "totalBatches": "ମୋଟ ବ୍ୟାଚ",
+    "verifiedBatches": "ସତ୍ୟାପିତ ବ୍ୟାଚ",
+    "activeUsers": "ସକ୍ରିୟ ବ୍ୟବହାରକାରୀ",
+    "completionRate": "ସମାପ୍ତି ହାର",
+    "statusDistribution": "ସ୍ଥିତି ବଣ୍ଟନ",
+    "allBatches": "ସମସ୍ତ ବ୍ୟାଚ",
+    "farmer": "ଚାଷୀ",
+    "created": "ନିର୍ମିତ"
+  }
+}
+
